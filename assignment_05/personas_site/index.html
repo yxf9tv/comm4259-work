@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Personas: Online Course Retailer</title>
+  <style>
+    :root {
+      --ink: #1d2433;
+      --muted: #5b6475;
+      --line: #e2e5ea;
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --accent: #2f5d8a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    header {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 56px 24px 24px;
+    }
+    header p.kicker {
+      margin: 0 0 8px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 { margin: 0 0 12px; font-size: 2.1rem; line-height: 1.2; }
+    header p.summary { margin: 0; color: var(--muted); max-width: 70ch; }
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 16px 24px 64px;
+      display: grid;
+      gap: 24px;
+    }
+    article {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    article img {
+      width: 100%;
+      height: 100%;
+      min-height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .body { padding: 24px 28px; }
+    .cluster {
+      margin: 0 0 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    h2 { margin: 0 0 16px; font-size: 1.45rem; }
+    h3 {
+      margin: 16px 0 4px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .body p { margin: 0; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 0 24px 40px;
+    }
+    @media (max-width: 720px) {
+      article { grid-template-columns: 1fr; }
+      article img { height: 220px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="kicker">Customer segments</p>
+    <h1>Five Customer Personas for the Online Course Retailer</h1>
+    <p class="summary">These five segments come from k-means clustering (k = 5) of 5,100 customers of an online course retailer, using their demographics, course subjects, and email/mail contact preferences.</p>
+  </header>
+
+  <main>
+    <article>
+      <img src="cluster0.png" alt="Persona image for Cluster 0, Everyday buyer">
+      <div class="body">
+        <p class="cluster">Cluster 0</p>
+        <h2>Everyday buyer</h2>
+        <h3>Description</h3>
+        <p>This group has an average birth year of 1945.89, making it the oldest of the five clusters. The gender distribution is also fairly balanced, with 47.3% belonging to one gender and 52% belonging to the other.</p>
+        <h3>Marketing strategy</h3>
+        <p>I would target this group through direct mail because of their older demographic. The retailer could offer discounts on everyday products to encourage repeat purchases.</p>
+      </div>
+    </article>
+
+    <article>
+      <img src="cluster1.png" alt="Persona image for Cluster 1, Loyal Customer">
+      <div class="body">
+        <p class="cluster">Cluster 1</p>
+        <h2>Loyal Customer</h2>
+        <h3>Description</h3>
+        <p>This group has an average birth year of 1949.37. What stands out about this cluster is that 99.5% of its customers belong to the same gender category.</p>
+        <h3>Marketing strategy</h3>
+        <p>I would use direct mail to advertise discounts and rewards for repeat customers. The retailer could also recommend products based on previous purchases.</p>
+      </div>
+    </article>
+
+    <article>
+      <img src="cluster2.png" alt="Persona image for Cluster 2, Lone Wolf">
+      <div class="body">
+        <p class="cluster">Cluster 2</p>
+        <h2>Lone Wolf</h2>
+        <h3>Description</h3>
+        <p>This is the largest of the five clusters, with an average birth year of 1947.70. Much like Cluster 1, this group is primarily made up of one gender (99.8%), but of the opposite gender category.</p>
+        <h3>Marketing strategy</h3>
+        <p>I would target this group through direct mail and offer discounts on products that align with their previous purchases.</p>
+      </div>
+    </article>
+
+    <article>
+      <img src="cluster3.png" alt="Persona image for Cluster 3, Mysterious">
+      <div class="body">
+        <p class="cluster">Cluster 3</p>
+        <h2>Mysterious</h2>
+        <h3>Description</h3>
+        <p>This group has an average birth year of 1951.01. However, 100% of the customers fall into the third gender category. Two other categorical variables also have percentages of 99.7% and 99.2%. I think this cluster is more representative of how missing values were filled in than an actual group of similar customers.</p>
+        <h3>Marketing strategy</h3>
+        <p>I would focus on collecting more information about these customers before targeting them with specific products. In the meantime, the retailer could send general discounts through email.</p>
+      </div>
+    </article>
+
+    <article>
+      <img src="cluster4.png" alt="Persona image for Cluster 4, Family friendly">
+      <div class="body">
+        <p class="cluster">Cluster 4</p>
+        <h2>Family friendly</h2>
+        <h3>Description</h3>
+        <p>This group has an average birth year of 1961.91, making it the youngest of the five clusters. Assuming the identified column represents the presence of children, 100% of the customers in this group have children.</p>
+        <h3>Marketing strategy</h3>
+        <p>I would target this group through email with discounts on household products and family essentials. The retailer could also bundle products together to help families save money.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>COMM 4259, Assignment 5: Clustering</footer>
+</body>
+</html>
